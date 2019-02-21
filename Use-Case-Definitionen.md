@@ -25,4 +25,22 @@ Structure of parameter object is defined by trigger type
     }
   }
 }
+{
+  "trigger": {
+    "type": "GoodMorning"
+    "parameters": {
+      "name": "Tony",
+      "homelocation": {
+        "city": "Stuttgart",
+        "postalCode": "70174",
+        "adress": "Herdweg 29/31"
+      },
+      "worklocation": {
+        "city": "Stuttgart",
+        "postalCode": "70178",
+        "adress": "Rotebühlpl. 41"
+        }
+    }
+  }
+}
 ```Programm, mit verschiedenen "libraries"
