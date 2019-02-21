@@ -10,6 +10,15 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
+    "type": "DailyOverview"
+    "parameters": {
+       
+    }
+  }
+}
+
+{
+  "trigger": {
     "type": "ReiseEmpfehlung"
     "parameters": {
       "destination": "Stuttgart"
