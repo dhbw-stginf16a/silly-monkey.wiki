@@ -58,7 +58,7 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
-    "type": "PersonalTrainer"
+    "type": "PersonalTrainer",
     "parameters": {
       "pollenDensity": "low",
 	  "dayTime": "morning",
