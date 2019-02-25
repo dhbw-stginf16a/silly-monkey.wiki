@@ -3,14 +3,26 @@ Structure of parameter object is defined by trigger type
 ```json
 {
   "trigger": {
-    "type": "HomeOffice"
-    "parameters": {}
+    "type": "HomeOffice",
+    "parameters": {
+      "homelocation": {
+        "city": "Stuttgart",
+        "postalCode": "70174",
+        "adress": "Herdweg 29/31"
+        },
+      "worklocation": {
+        "city": "Stuttgart",
+        "postalCode": "70178",
+        "adress": "Rotebühlpl. 41"
+        },
+      "allergies": ["graeser", "roggen", "birke"]
+    }
   }
 }
 
 {
   "trigger": {
-    "type": "DailyOverview"
+    "type": "DailyOverview",
     "parameters": {
        
     }
@@ -19,7 +31,7 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
-    "type": "ReiseEmpfehlung"
+    "type": "ReiseEmpfehlung",
     "parameters": {
       "destination": "Stuttgart"
     }
@@ -27,7 +39,7 @@ Structure of parameter object is defined by trigger type
 }
 {
   "trigger": {
-    "type": "GoodMorning"
+    "type": "GoodMorning",
     "parameters": {
       "name": "Tony",
       "homelocation": {
@@ -54,4 +66,5 @@ Structure of parameter object is defined by trigger type
     }
   }
 }
+
 ```Programm, mit verschiedenen "libraries"
