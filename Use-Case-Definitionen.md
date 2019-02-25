@@ -3,7 +3,7 @@ Structure of parameter object is defined by trigger type
 ```json
 {
   "trigger": {
-    "type": "HomeOffice"
+    "type": "HomeOffice",
     "parameters": {
       "homelocation": {
         "city": "Stuttgart",
@@ -22,7 +22,7 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
-    "type": "DailyOverview"
+    "type": "DailyOverview",
     "parameters": {
        
     }
@@ -31,7 +31,7 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
-    "type": "ReiseEmpfehlung"
+    "type": "ReiseEmpfehlung",
     "parameters": {
       "destination": "Stuttgart"
     }
@@ -39,7 +39,7 @@ Structure of parameter object is defined by trigger type
 }
 {
   "trigger": {
-    "type": "GoodMorning"
+    "type": "GoodMorning",
     "parameters": {
       "name": "Tony",
       "homelocation": {
