@@ -43,4 +43,15 @@ Structure of parameter object is defined by trigger type
     }
   }
 }
+
+{
+  "trigger": {
+    "type": "PersonalTrainer"
+    "parameters": {
+      "pollenDensity": "low",
+	  "dayTime": "morning",
+	  "particulatesDensity": "low"
+    }
+  }
+}
 ```Programm, mit verschiedenen "libraries"
