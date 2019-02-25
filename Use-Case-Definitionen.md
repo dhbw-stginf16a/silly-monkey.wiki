@@ -56,5 +56,4 @@ Structure of parameter object is defined by trigger type
   }
 }
 
-{}
 ```Programm, mit verschiedenen "libraries"
