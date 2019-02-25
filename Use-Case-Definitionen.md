@@ -4,7 +4,19 @@ Structure of parameter object is defined by trigger type
 {
   "trigger": {
     "type": "HomeOffice"
-    "parameters": {}
+    "parameters": {
+      "homelocation": {
+        "city": "Stuttgart",
+        "postalCode": "70174",
+        "adress": "Herdweg 29/31"
+        },
+      "worklocation": {
+        "city": "Stuttgart",
+        "postalCode": "70178",
+        "adress": "Rotebühlpl. 41"
+        },
+      "allergies": ["graeser", "roggen", "birke"]
+    }
   }
 }
 
