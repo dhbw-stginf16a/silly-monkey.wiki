@@ -77,7 +77,7 @@ Structure of parameter object is defined by trigger type
 	  "dayTime": "morning",
 	  "weather": "sunny",
 	  "temperature": "20",
-	  "particulatesDensity": "low"
+	  "particulatesDensity": "no"
     }
   }
 }
