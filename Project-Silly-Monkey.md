@@ -38,7 +38,11 @@ PDA - Personal Digital Agent
 - Verkehrsabfrage
   - https://verkehrsinfo.de/ || https://developer.deutschebahn.com/store/
 - Feinstaub (geheime Idee, nur für uns ... also nich ins Architekturdiagramm?? => NEIN ... zu spät)
-  - https://github.com/momorientes/istheutefeinstaubalarm
+  - https://www.stuttgart.de/feinstaubalarm/widget/xtrasmall
+  - https://archive.luftdaten.info/
+  - https://www.lubw.baden-wuerttemberg.de/luft/feinstaub-stuttgart?stationId=Vergleich
+  - https://deutschland.maps.luftdaten.info/#6/51.165/10.455
+  - https://luftdaten.info/
 - Personal Preferences
 
 ## Possible Monitoring Services (from Slide)
