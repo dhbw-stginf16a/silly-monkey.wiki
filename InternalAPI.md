@@ -15,9 +15,9 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
-    "type": "ReiseEmpfehlung",
+    "type": "DailyOverview",
     "parameters": {
-      "destination": "Stuttgart"
+      "key": "meetings/traffic/overview"
     }
   }
 }
@@ -38,9 +38,9 @@ Structure of parameter object is defined by trigger type
 
 {
   "trigger": {
-    "type": "ReiseEmpfehlung",
+    "type": "Daily Overview",
     "parameters": {
-      "destination": "Stuttgart"
+      "key": "meetings/traffic/overview"
     }
   }
 }
