@@ -17,7 +17,7 @@ Structure of parameter object is defined by trigger type
   "trigger": {
     "type": "DailyOverview",
     "parameters": {
-      "key": "meetings/traffic/overview"
+      "type": "meetings/traffic/overview"
     }
   }
 }
