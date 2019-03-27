@@ -1,7 +1,11 @@
 ```
 {
     "value": {
-        "city": "Stuttgart"
+        "city": "Stuttgart",
+        "pollen": [
+            "Hasel",
+            "Roggen"
+        ]
     }
 }
 ```
