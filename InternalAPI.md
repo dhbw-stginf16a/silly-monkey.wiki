@@ -61,6 +61,14 @@ POST /triggerRouter/<setReminder>
   }
 }
 
+POST /triggerRouter/proacive
+body:
+```
+{
+  "use-case": "Home Office",  // Wird in der Benachrichtigkeit so angezeigt: "New message from {}"
+  "text": "Wird vorgelesen, wenn auf die Benachrichtigung geklickt wird."
+```
+
 ### Use-Case to Adapter
 
 GET /adapter/<feinstaub>
