@@ -50,6 +50,7 @@ Structure of parameter object is defined by trigger type
 Wird aufgerufen, falls der Use-case Sachen(Preferences) speichern möchte oder einen Timer setzen möchte
 
 POST /triggerRouter/<setReminder>
+```
 {
   "set": {
     "type": "Reminder",
@@ -60,13 +61,17 @@ POST /triggerRouter/<setReminder>
     }
   }
 }
-
-POST /triggerRouter/proacive
-body:
 ```
+
+POST /triggerRouter/proactive
+
+body:
+
+```javascript
 {
   "use-case": "Home Office",  // Wird in der Benachrichtigkeit so angezeigt: "New message from {}"
   "text": "Wird vorgelesen, wenn auf die Benachrichtigung geklickt wird."
+}
 ```
 
 ### Use-Case to Adapter
