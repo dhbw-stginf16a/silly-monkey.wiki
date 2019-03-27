@@ -1,0 +1,7 @@
+```
+{
+    "value": {
+        "city": "Stuttgart"
+    }
+}
+```
