@@ -8,7 +8,8 @@
         ],
         "favRoads": "[A81, B464]",
         "homeStation": "Böblingen",
-        "location": "Stuttgart"
+        "location": "Stuttgart",
+        "region": "Hohenlohe/mittlerer Neckar/Oberschwaben"
     }
 }
 ```
