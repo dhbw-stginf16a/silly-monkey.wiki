@@ -63,7 +63,8 @@ POST /triggerRouter/<setReminder>
 }
 ```
 
-POST /triggerRouter/proactive
+## Proactive
+POST trigger-router:5000/proactive
 
 body:
 
